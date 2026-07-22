@@ -1,0 +1,4 @@
+# No ownership rule is active in the uninitialized template.
+# Run `npm run init:project -- --name "..." --go-live YYYY-MM-DD --owner @user`
+# or replace these comments with rules using owners who have repository access.
+

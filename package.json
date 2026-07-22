@@ -1,0 +1,36 @@
+{
+  "name": "new-application",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A greenfield application repository with shared engineering standards.",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "npm@11.6.2",
+  "scripts": {
+    "prepare": "husky",
+    "init:project": "node scripts/initialize-project.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint:markdown": "markdownlint-cli2",
+    "lint": "npm run format:check && npm run lint:markdown",
+    "test": "node --test",
+    "check:repo": "node scripts/check-repository.mjs",
+    "check": "npm run check:repo && npm run lint && npm test"
+  },
+  "lint-staged": {
+    "*.{cjs,css,html,js,json,jsonc,jsx,mjs,scss,ts,tsx,yaml,yml}": "prettier --write --ignore-unknown",
+    "*.md": [
+      "prettier --write --ignore-unknown",
+      "markdownlint-cli2 --fix"
+    ]
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.2.1",
+    "@commitlint/config-conventional": "21.2.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.1.1",
+    "markdownlint-cli2": "0.23.1",
+    "prettier": "3.9.6"
+  }
+}

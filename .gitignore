@@ -1,0 +1,61 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output and generated files
+.cache/
+.parcel-cache/
+.turbo/
+.next/
+.nuxt/
+.output/
+build/
+dist/
+out/
+target/
+coverage/
+*.tsbuildinfo
+
+# Logs and runtime data
+*.log
+logs/
+*.pid
+*.pid.lock
+
+# Test and analysis caches
+.nyc_output/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE and editor state
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
